@@ -1,0 +1,2 @@
+9 anomalous readings detected - inspect equipment.
+Average vibration in last 24h is high - bearing wear suspected.
