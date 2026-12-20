@@ -1,0 +1,9 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+streamlit
+paho-mqtt
+cryptography
+requests
+SpeechRecognition
